@@ -26,33 +26,55 @@
 
 I'm a final-year **Artificial Intelligence & Data Science** undergraduate at **Coimbatore Institute of Technology**, passionate about engineering intelligent systems that solve meaningful real-world problems.
 
-My work spans **Agentic AI, Generative AI, Machine Learning, Multimodal Intelligence, and Full-Stack AI Engineering** — with an emphasis on building practical, interpretable, and deployable solutions.
-
-```yaml
-name: Irfan Kazir M
-role: AI Engineer | Python Developer
-education: B.Tech Artificial Intelligence & Data Science
-institution: Coimbatore Institute of Technology
-cgpa: 8.3 / 10
-
-interests:
-  - Agentic AI & Multi-Agent Systems
-  - Generative AI & Large Language Models
-  - Machine Learning & Deep Learning
-  - Computer Vision & NLP
-  - Full-Stack AI Engineering
-
-philosophy: "Learn continuously. Build intentionally."
-```
+My work spans Agentic AI, Generative AI, Machine Learning, Multimodal Intelligence, and Full-Stack AI Engineering — with an emphasis on building practical, interpretable, and deployable solutions.
 
 <br/>
 
 <div align="center">
 
-| Education | Academic Performance | Recognition |
-| :---: | :---: | :---: |
-| **B.Tech AI & DS** | **8.3 / 10 CGPA** | **Hackathon Runner-Up** |
-| Coimbatore Institute of Technology | Final Year | AIGNITE'25 |
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="https://img.icons8.com/fluency/48/graduation-cap.png" width="40"/>
+<h3>Education</h3>
+<b>B.Tech AI & Data Science</b>
+<br/>
+<sub>Coimbatore Institute of Technology</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.icons8.com/fluency/48/medal.png" width="40"/>
+<h3>Academic Performance</h3>
+<b>8.3 / 10 CGPA</b>
+<br/>
+<sub>Final-Year Undergraduate</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.icons8.com/fluency/48/trophy.png" width="40"/>
+<h3>Recognition</h3>
+<b>First Runner-Up</b>
+<br/>
+<sub>AIGNITE'25 AI Hackathon</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+### Core Focus
+
+| Specialization | Areas of Interest |
+| :--- | :--- |
+| **Intelligent Systems** | Agentic AI, Multi-Agent Architectures, MCP, A2A |
+| **Generative AI** | Large Language Models, Agent Orchestration, Tool Calling |
+| **Machine Intelligence** | Machine Learning, Deep Learning, Explainable AI |
+| **Multimodal AI** | Computer Vision, NLP, Audio & Visual Intelligence |
+| **AI Engineering** | Full-Stack Development, API Integration, Cloud Deployment |
+
+<br/>
+
+<div align="center">
+
+<i>“Learn continuously. Build intentionally. Innovate responsibly.”</i>
 
 </div>
 
@@ -62,9 +84,11 @@ philosophy: "Learn continuously. Build intentionally."
 
 <div align="center">
 
-### Languages & Development
+### Programming & Development
 
 <img src="https://skillicons.dev/icons?i=python,ts,git,github,vscode&theme=dark"/>
+
+<br/>
 
 ### Artificial Intelligence & Machine Learning
 
@@ -80,13 +104,19 @@ philosophy: "Learn continuously. Build intentionally."
 ![MCP](https://img.shields.io/badge/MCP-172554?style=flat-square)
 ![A2A](https://img.shields.io/badge/A2A%20Protocol-172554?style=flat-square)
 
+<br/>
+
 ### Full-Stack Engineering
 
 <img src="https://skillicons.dev/icons?i=nextjs,react,fastapi,flask&theme=dark"/>
 
+<br/>
+
 ### Databases & Persistence
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark"/>
+
+<br/>
 
 ### Cloud & Deployment
 
@@ -96,6 +126,8 @@ philosophy: "Learn continuously. Build intentionally."
 
 ![Railway](https://img.shields.io/badge/Railway-181717?style=flat-square&logo=railway&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-181717?style=flat-square&logo=googlecolab&logoColor=white)
+
+<br/>
 
 ### Data Science & Analytics
 
@@ -133,12 +165,36 @@ philosophy: "Learn continuously. Build intentionally."
 
 <div align="center">
 
-| Project | Reported Accuracy | Domain |
-| :--- | :---: | :--- |
-| **Twiggy Genie** | **96%** | Agentic AI & Conversational Commerce |
-| **X-CommAI** | **93%** | Multimodal Intelligence |
-| **DynoSense AI** | **95.3%** | Industrial Artificial Intelligence |
-| **Text-to-SQL** | **91%** | Multi-Agent Systems |
+<table>
+<tr>
+<td align="center" width="25%">
+<h2>96%</h2>
+<b>Twiggy Genie</b>
+<br/>
+<sub>Agentic AI</sub>
+</td>
+<td align="center" width="25%">
+<h2>93%</h2>
+<b>X-CommAI</b>
+<br/>
+<sub>Multimodal AI</sub>
+</td>
+<td align="center" width="25%">
+<h2>95.3%</h2>
+<b>DynoSense AI</b>
+<br/>
+<sub>Industrial AI</sub>
+</td>
+<td align="center" width="25%">
+<h2>91%</h2>
+<b>Text-to-SQL</b>
+<br/>
+<sub>Multi-Agent AI</sub>
+</td>
+</tr>
+</table>
+
+<sub>Reported project accuracy metrics</sub>
 
 </div>
 
@@ -169,24 +225,31 @@ An intelligent, full-stack conversational commerce platform that transforms natu
 
 **System Architecture**
 
-```text
-Next.js / React
-       │
-       ▼
-FastAPI Backend
-       │
-       ▼
-Gemini + LangGraph Agent
-       │
-       ▼
-Authenticated MCP Server
-       │
-       ▼
-Commerce API
-       │
-       ▼
-PostgreSQL Database
-```
+<div align="center">
+
+<b>Next.js / React</b>
+
+↓
+
+<b>FastAPI Backend</b>
+
+↓
+
+<b>Gemini + LangGraph Agent</b>
+
+↓
+
+<b>Authenticated MCP Server</b>
+
+↓
+
+<b>Commerce API</b>
+
+↓
+
+<b>PostgreSQL Database</b>
+
+</div>
 
 **Technology Stack**
 
@@ -296,13 +359,13 @@ A collaborative multi-agent system that bridges natural language and structured 
 
 <table>
 <tr>
-<td>
+<td width="100%">
 
 ### Magnus Vista Labs
 
 **Team Lead — Multi-Agent AI Development**
 
-`May 2025 — June 2025`
+![Duration](https://img.shields.io/badge/May%202025-June%202025-172554?style=flat-square)
 
 Led the development of an intelligent Text-to-SQL system, integrating natural language processing, database querying, offline model inference, and multi-agent communication.
 
@@ -321,12 +384,48 @@ Led the development of an intelligent Text-to-SQL system, integrating natural la
 
 ## 05 &nbsp; / &nbsp; Recognition & Leadership
 
-| Recognition | Organization / Event |
-| :--- | :--- |
-| 🥈 **First Runner-Up** | AIGNITE'25 AI Hackathon — 40+ competing teams |
-| **Head Coordinator** | CODE O' CLOCK 2026 |
-| **Chairperson** | MATRIX'26 Sports Fest |
-| **Captain** | CIT Volleyball Team |
+<table>
+<tr>
+<td align="center" width="15%">
+<img src="https://img.icons8.com/fluency/48/trophy.png" width="36"/>
+</td>
+<td>
+<b>First Runner-Up — AIGNITE'25 AI Hackathon</b>
+<br/>
+<sub>Secured second place among 40+ competing teams.</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.icons8.com/fluency/48/source-code.png" width="36"/>
+</td>
+<td>
+<b>Head Coordinator — CODE O' CLOCK 2026</b>
+<br/>
+<sub>Technical event coordination and leadership.</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.icons8.com/fluency/48/conference-call.png" width="36"/>
+</td>
+<td>
+<b>Chairperson — MATRIX'26 Sports Fest</b>
+<br/>
+<sub>Sports event leadership and organization.</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.icons8.com/fluency/48/volleyball.png" width="36"/>
+</td>
+<td>
+<b>Captain — CIT Volleyball Team</b>
+<br/>
+<sub>Team leadership, collaboration, and sportsmanship.</sub>
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -334,33 +433,13 @@ Led the development of an intelligent Text-to-SQL system, integrating natural la
 
 | Certification | Issuing Organization |
 | :--- | :--- |
-| SQL and Relational Databases 101 | **IBM** |
-| Ethical Hacking | **NPTEL** |
-| Programming in Java | **NPTEL** |
+| SQL and Relational Databases 101 | ![IBM](https://img.shields.io/badge/IBM-054ADA?style=flat-square&logo=ibm&logoColor=white) |
+| Ethical Hacking | ![NPTEL](https://img.shields.io/badge/NPTEL-172554?style=flat-square) |
+| Programming in Java | ![NPTEL](https://img.shields.io/badge/NPTEL-172554?style=flat-square) |
 
 <br/>
 
-## 07 &nbsp; / &nbsp; Engineering Interests
-
-<div align="center">
-
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-172554?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-172554?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/Large%20Language%20Models-172554?style=for-the-badge)
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-172554?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-172554?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-172554?style=for-the-badge)
-
-![NLP](https://img.shields.io/badge/NLP-172554?style=for-the-badge)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-172554?style=for-the-badge)
-![AI Engineering](https://img.shields.io/badge/AI%20Engineering-172554?style=for-the-badge)
-
-</div>
-
-<br/>
-
-## 08 &nbsp; / &nbsp; GitHub Analytics
+## 07 &nbsp; / &nbsp; GitHub Analytics
 
 <div align="center">
 
@@ -386,7 +465,8 @@ Led the development of an intelligent Text-to-SQL system, integrating natural la
 
 ## Let's Build Something Meaningful.
 
-Interested in opportunities and collaborations in  
+Interested in opportunities and collaborations in
+
 **AI Engineering · Agentic AI · Machine Learning · Software Development**
 
 <br/>
@@ -402,7 +482,7 @@ Interested in opportunities and collaborations in
 
 ### Ideas. Intelligence. Impact.
 
-<sub>Learn continuously. Build intentionally. Innovate responsibly.</sub>
+<sub>Engineering the future, one intelligent system at a time.</sub>
 
 <br/><br/>
 
